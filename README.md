@@ -102,16 +102,6 @@ lib/
 
 ---
 
-## 👥 Team
-
-| Name | Responsibility |
-|------|----------------|
-| Nafisa Jahan | App UI/UX design and frontend development |
-| Rosni Akter | System architecture, backend development and API integration |
-| Md. Mehedi Hasan | Database design |
-
----
-
 ## 📄 License
 
 Released under the **MIT License** — see [LICENSE](LICENSE).
